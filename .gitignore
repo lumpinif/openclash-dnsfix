@@ -1,0 +1,12 @@
+# Local router exports and secrets
+*.uci
+*.secret
+*.env
+*.log
+
+# Temporary captures
+tmp/
+*.tmp
+
+# macOS
+.DS_Store
